@@ -1,0 +1,14 @@
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\bin\Debug\net8.0\flutter.exe
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\bin\Debug\net8.0\flutter.deps.json
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\bin\Debug\net8.0\flutter.runtimeconfig.json
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\bin\Debug\net8.0\flutter.dll
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\bin\Debug\net8.0\flutter.pdb
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\flutter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\flutter.AssemblyInfoInputs.cache
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\flutter.AssemblyInfo.cs
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\flutter.csproj.CoreCompileInputs.cache
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\flutter.dll
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\refint\flutter.dll
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\flutter.pdb
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\flutter.genruntimeconfig.cache
+C:\Users\DELL\PemogramanMobile_Flutter\flutter\flutter\obj\Debug\net8.0\ref\flutter.dll
